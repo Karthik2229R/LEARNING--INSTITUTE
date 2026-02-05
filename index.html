@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexaLearn Institute - Empowering Future Innovators</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-graduation-cap me-2"></i>
+                <span class="brand-text">NexaLearn</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn-enroll" href="#enroll">Enroll Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="lightning-bg"></div>
+        <div class="particles"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="hero-title">
+                            <span class="glitch" data-text="Transform Your Future">Transform Your Future</span>
+                        </h1>
+                        <p class="hero-subtitle">Master cutting-edge skills with our world-class courses in Technology, AI, Design, and Business</p>
+                        <div class="hero-buttons">
+                            <a href="#courses" class="btn btn-primary btn-lg btn-glow">
+                                <i class="fas fa-rocket me-2"></i>Start Learning
+                            </a>
+                            <a href="#features" class="btn btn-outline-light btn-lg ms-3">
+                                <i class="fas fa-play-circle me-2"></i>Watch Demo
+                            </a>
+                        </div>
+                        <div class="stats-row mt-5">
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="50000">0</div>
+                                <div class="stat-label">Students</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="500">0</div>
+                                <div class="stat-label">Courses</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number" data-count="98">0</div>
+                                <div class="stat-label">% Success</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <div class="floating-card">
+                            <i class="fas fa-brain fa-3x"></i>
+                            <h4>AI & Machine Learning</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section with Lightning Cards -->
+    <section id="courses" class="courses-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">
+                    <span class="text-gradient">Featured Courses</span>
+                </h2>
+                <p class="section-subtitle">Explore our premium courses designed by industry experts</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Course Card 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3 class="course-title">Artificial Intelligence</h3>
+                            <p class="course-desc">Master AI fundamentals, neural networks, and deep learning with hands-on projects</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 12 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Advanced</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$599</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 class="course-title">Full Stack Development</h3>
+                            <p class="course-desc">Build modern web applications using React, Node.js, and cloud technologies</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 16 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Intermediate</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$499</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h3 class="course-title">UI/UX Design</h3>
+                            <p class="course-desc">Create stunning user experiences with Figma, Adobe XD, and design thinking</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 10 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Beginner</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$399</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="course-title">Data Science</h3>
+                            <p class="course-desc">Analyze complex data, build models, and drive insights with Python and R</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 14 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Advanced</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$649</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3 class="course-title">Cybersecurity</h3>
+                            <p class="course-desc">Protect systems and networks with ethical hacking and security protocols</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 12 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Intermediate</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$549</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Card 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="lightning-card">
+                        <div class="card-glow"></div>
+                        <div class="card-content">
+                            <div class="course-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3 class="course-title">Mobile App Development</h3>
+                            <p class="course-desc">Create native iOS and Android apps with Flutter and React Native</p>
+                            <div class="course-meta">
+                                <span><i class="fas fa-clock"></i> 14 Weeks</span>
+                                <span><i class="fas fa-signal"></i> Intermediate</span>
+                            </div>
+                            <div class="course-footer">
+                                <div class="price">$499</div>
+                                <a href="#" class="btn btn-course">Enroll Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">
+                    <span class="text-gradient">Why Choose NexaLearn?</span>
+                </h2>
+                <p class="section-subtitle">Experience the future of online education</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <h4>Expert Instructors</h4>
+                        <p>Learn from industry leaders with real-world experience</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h4>Certifications</h4>
+                        <p>Earn recognized certificates to boost your career</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h4>Flexible Learning</h4>
+                        <p>Study at your own pace, anytime, anywhere</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Community Support</h4>
+                        <p>Join a vibrant community of learners worldwide</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section py-5">
+        <div class="container">
+            <div class="section-header text-center mb-5">
+                <h2 class="section-title">
+                    <span class="text-gradient">Student Success Stories</span>
+                </h2>
+                <p class="section-subtitle">Hear from our amazing students</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"NexaLearn transformed my career! The AI course was comprehensive and the instructors were incredibly supportive. Landed my dream job at a tech giant!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Student">
+                            <div>
+                                <h5>Sarah Johnson</h5>
+                                <p>AI Engineer at TechCorp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"The hands-on projects and real-world applications made all the difference. I went from beginner to professional developer in just 4 months!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=13" alt="Student">
+                            <div>
+                                <h5>Michael Chen</h5>
+                                <p>Full Stack Developer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Best investment I've made in myself. The UI/UX course gave me the skills and confidence to start my own design agency. Forever grateful!"</p>
+                        <div class="testimonial-author">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Student">
+                            <div>
+                                <h5>Emily Rodriguez</h5>
+                                <p>UX Designer & Founder</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <h2 class="mb-4">Get In Touch</h2>
+                    <p class="mb-4">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h5>Address</h5>
+                                <p>123 Tech Street, Innovation Hub, CA 94025</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h5>Phone</h5>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h5>Email</h5>
+                                <p>info@nexalearn.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <form class="contact-form">
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Subject" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h3 class="mb-3"><i class="fas fa-graduation-cap me-2"></i>NexaLearn</h3>
+                    <p>Empowering learners worldwide with cutting-edge education and industry-relevant skills.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Courses</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">AI & ML</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Data Science</a></li>
+                        <li><a href="#">Design</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Company</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 NexaLearn Institute. All rights reserved. Made with <i class="fas fa-heart text-danger"></i> for learners worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
